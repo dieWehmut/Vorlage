@@ -1,13 +1,18 @@
 ---
 title: Development Log
-date: 2026/10/30 16:15
+date: 2026/11/20 20:47
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `89531e0ab8695e6d75c0596a658e3c1ead77093e`.
+Generated from source commit `3dc66c34a76be3c956b61767b2fa8f7b7420c872`.
 
+- 3dc66c3 2026-11-20T20:47:44+08:00 - feat(images): add image annotations saved in the browser
+- d04fa95 2026-11-20T20:27:17+08:00 - fix(ci): deploy Pages using the uploaded artifact id
+- 948ae00 2026-11-20T11:26:59Z - chore: sync capture assets
+- a9979bb 2026-11-20T19:24:02+08:00 - chore(data): refresh digital signal processing note and screenshot indexes
+- df1f100 2026-11-20T17:51:14+08:00 - docs: rebuild digital signal processing notes as lecture screenshots
 - 89531e0 2026-10-30T16:15:18+08:00 - fix(ci): fetch full history so doc dates stay per-file
 - 02d7c49 2026-10-30T15:44:18+08:00 - fix(markdown): render inline math that follows a display block
 - 0c46236 2026-10-25T12:46:59+08:00 - feat(site): serve the website list from GitHub Pages
