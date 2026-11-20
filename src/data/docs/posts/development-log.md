@@ -1,13 +1,15 @@
 ---
 title: Development Log
-date: 2026/11/21 00:08
+date: 2026/11/21 00:25
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `f2db609061995a7477f41480d714e480545522ce`.
+Generated from source commit `189e4150f28eca0ff12ff232e5a8a2eca2139275`.
 
+- 189e415 2026-11-21T00:25:11+08:00 - fix(images): align annotations with thumbnail hover animations
+- 4d8d87d 2026-11-21T00:22:03+08:00 - fix(ci): wait for uploaded Pages artifacts to become visible
 - f2db609 2026-11-21T00:08:45+08:00 - chore: index deep learning notes and lecture captures
 - 3e06949 2026-11-21T00:05:40+08:00 - ci: verify large screenshot galleries before deployment
 - 69b3072 2026-11-21T00:03:42+08:00 - docs: complete deep learning notes from eleven lecture PDFs
