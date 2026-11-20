@@ -1,13 +1,18 @@
 ---
 title: Development Log
-date: 2026/11/20 20:47
+date: 2026/11/21 00:08
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `3dc66c34a76be3c956b61767b2fa8f7b7420c872`.
+Generated from source commit `f2db609061995a7477f41480d714e480545522ce`.
 
+- f2db609 2026-11-21T00:08:45+08:00 - chore: index deep learning notes and lecture captures
+- 3e06949 2026-11-21T00:05:40+08:00 - ci: verify large screenshot galleries before deployment
+- 69b3072 2026-11-21T00:03:42+08:00 - docs: complete deep learning notes from eleven lecture PDFs
+- bc060a5 2026-11-21T00:03:09+08:00 - fix(capture): bound generated types for large image galleries
+- 5c34ab1 2026-11-21T00:02:37+08:00 - fix(images): keep local annotations visible on original images
 - 3dc66c3 2026-11-20T20:47:44+08:00 - feat(images): add image annotations saved in the browser
 - d04fa95 2026-11-20T20:27:17+08:00 - fix(ci): deploy Pages using the uploaded artifact id
 - 948ae00 2026-11-20T11:26:59Z - chore: sync capture assets

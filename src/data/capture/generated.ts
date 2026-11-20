@@ -1,5 +1,7 @@
 import type { CaptureAsset } from '../../types/content'
 
-export const generatedCaptureAssets: CaptureAsset[] = [] as CaptureAsset[]
+const captureAssetGroups: CaptureAsset[][] = []
+
+export const generatedCaptureAssets: CaptureAsset[] = captureAssetGroups.flat()
 
 export default generatedCaptureAssets
