@@ -1,13 +1,18 @@
 ---
 title: Development Log
-date: 2026/11/21 00:25
+date: 2026/12/02 15:12
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `189e4150f28eca0ff12ff232e5a8a2eca2139275`.
+Generated from source commit `045d0c7dcfe78cc26a15feaf97c8c8cc72adf1c1`.
 
+- 045d0c7 2026-12-02T15:12:48+08:00 - style(markdown): use dark canvas for fullscreen editing
+- 5b9a3c4 2026-12-02T12:02:53+08:00 - feat(markdown): add DSP code completions
+- dcdafa0 2026-12-02T11:42:09+08:00 - fix(markdown): use native cursor while editing
+- 6655686 2026-12-02T11:28:57+08:00 - fix(markdown): hide sidebar during fullscreen editing
+- d368129 2026-12-02T10:50:43+08:00 - docs: 添加 Tailscale Peer Relay 配置指南
 - 189e415 2026-11-21T00:25:11+08:00 - fix(images): align annotations with thumbnail hover animations
 - 4d8d87d 2026-11-21T00:22:03+08:00 - fix(ci): wait for uploaded Pages artifacts to become visible
 - f2db609 2026-11-21T00:08:45+08:00 - chore: index deep learning notes and lecture captures
