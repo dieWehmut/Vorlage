@@ -1,13 +1,16 @@
 ---
 title: Development Log
-date: 2026/12/02 15:12
+date: 2026/12/04 22:49
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `045d0c7dcfe78cc26a15feaf97c8c8cc72adf1c1`.
+Generated from source commit `153502f6325e1d5461f45dd1f9ec2778ae92070b`.
 
+- 153502f 2026-12-04T22:49:46+08:00 - fix(markdown): enable Monaco DSP suggestions
+- f3354e6 2026-12-04T22:48:19+08:00 - fix(infra): restore reliable endpoint status checks
+- 0d43d18 2026-12-04T22:46:19+08:00 - fix(markdown): hide collapse control in fullscreen
 - 045d0c7 2026-12-02T15:12:48+08:00 - style(markdown): use dark canvas for fullscreen editing
 - 5b9a3c4 2026-12-02T12:02:53+08:00 - feat(markdown): add DSP code completions
 - dcdafa0 2026-12-02T11:42:09+08:00 - fix(markdown): use native cursor while editing
