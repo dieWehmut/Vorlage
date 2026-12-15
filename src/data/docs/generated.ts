@@ -17,15 +17,15 @@ export const generatedDocMeta: GeneratedDocMeta[] = [
     "id": "development-log",
     "type": "post",
     "title": "Development Log",
-    "date": "2026/12/15 13:46",
+    "date": "2026/12/15 15:17",
     "tags": [
       "devlog",
       "commit"
     ],
-    "summary": "Development Log\nGenerated from source commit 06861b3272c1e9343af65b16423d56034f4f3341.\n06861b3 2026-12-15T13:46:59+08...",
-    "wordCount": 7254,
+    "summary": "Development Log\nGenerated from source commit b80ec6b5cddd5395051d582698d07cc94ee7784d.\nb80ec6b 2026-12-15T15:17:23+08...",
+    "wordCount": 7288,
     "readingMinutes": 19,
-    "updated": "2026/12/15 13:46",
+    "updated": "2026/12/15 15:17",
     "path": "./posts/development-log.md"
   },
   {
@@ -40,7 +40,7 @@ export const generatedDocMeta: GeneratedDocMeta[] = [
     "summary": "Hello World\nWelcome to your new Vorlage site. Edit or replace this post to get started.\nThis template supports GitHub...",
     "wordCount": 38,
     "readingMinutes": 1,
-    "updated": "2026/12/15 13:46",
+    "updated": "2026/12/15 15:17",
     "path": "./posts/hello-world.md"
   },
   {
@@ -54,7 +54,7 @@ export const generatedDocMeta: GeneratedDocMeta[] = [
     "summary": "This is a sample note. Replace it with your own content.",
     "wordCount": 11,
     "readingMinutes": 1,
-    "updated": "2026/12/15 13:46",
+    "updated": "2026/12/15 15:17",
     "path": "./notes/sample-note.md"
   }
 ] as GeneratedDocMeta[]

@@ -1,13 +1,15 @@
 ---
 title: Development Log
-date: 2026/12/15 13:46
+date: 2026/12/15 15:17
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `06861b3272c1e9343af65b16423d56034f4f3341`.
+Generated from source commit `b80ec6b5cddd5395051d582698d07cc94ee7784d`.
 
+- b80ec6b 2026-12-15T15:17:23+08:00 - Serve public runnable posts from static Pages directories and retain the 404 shell
+- 772bbc2 2026-12-15T15:08:52+08:00 - Share Markdown code block eligibility with the Pages build
 - 06861b3 2026-12-15T13:46:59+08:00 - Exercise the site origin, preflight and job polling in the Sandkasten smoke tests
 - ecccb13 2026-12-15T13:41:49+08:00 - Handle job states, server cooldowns and failures in Markdown code blocks
 - 9b2d68b 2026-12-15T13:36:29+08:00 - Use the public Sandkasten origin for anonymous article runs and remove client tokens
