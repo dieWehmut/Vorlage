@@ -1,13 +1,16 @@
 ---
 title: Development Log
-date: 2026/12/04 22:49
+date: 2026/12/15 13:46
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `153502f6325e1d5461f45dd1f9ec2778ae92070b`.
+Generated from source commit `06861b3272c1e9343af65b16423d56034f4f3341`.
 
+- 06861b3 2026-12-15T13:46:59+08:00 - Exercise the site origin, preflight and job polling in the Sandkasten smoke tests
+- ecccb13 2026-12-15T13:41:49+08:00 - Handle job states, server cooldowns and failures in Markdown code blocks
+- 9b2d68b 2026-12-15T13:36:29+08:00 - Use the public Sandkasten origin for anonymous article runs and remove client tokens
 - 153502f 2026-12-04T22:49:46+08:00 - fix(markdown): enable Monaco DSP suggestions
 - f3354e6 2026-12-04T22:48:19+08:00 - fix(infra): restore reliable endpoint status checks
 - 0d43d18 2026-12-04T22:46:19+08:00 - fix(markdown): hide collapse control in fullscreen
