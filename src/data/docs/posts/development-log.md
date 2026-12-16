@@ -1,13 +1,14 @@
 ---
 title: Development Log
-date: 2026/12/15 15:17
+date: 2026/12/16 13:58
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `b80ec6b5cddd5395051d582698d07cc94ee7784d`.
+Generated from source commit `c33983dd91223dc7bb2966c887f694570c49dfc5`.
 
+- c33983d 2026-12-16T13:58:56+08:00 - Hide closed mobile drawers from focus and stop Giscus hash reloads
 - b80ec6b 2026-12-15T15:17:23+08:00 - Serve public runnable posts from static Pages directories and retain the 404 shell
 - 772bbc2 2026-12-15T15:08:52+08:00 - Share Markdown code block eligibility with the Pages build
 - 06861b3 2026-12-15T13:46:59+08:00 - Exercise the site origin, preflight and job polling in the Sandkasten smoke tests
