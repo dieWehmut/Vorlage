@@ -1,13 +1,14 @@
 ---
 title: Development Log
-date: 2026/12/16 14:36
+date: 2026/12/17 14:06
 tags: [devlog, commit]
 ---
 
 # Development Log
 
-Generated from source commit `c6800cd74c1c73e0e054dbf7366877eca1354731`.
+Generated from source commit `fb5a4aaf357012d899a67c9b32b5d1107e62fb86`.
 
+- fb5a4aa 2026-12-17T14:06:17+08:00 - Handle container-aware markdown fences and safe image data URLs
 - c6800cd 2026-12-16T14:36:08+08:00 - Fix note fixture casing in PDF and math test scripts
 - f36da6c 2026-12-16T14:24:40+08:00 - Harden markdown URL sanitization and unify code fence parsing
 - c33983d 2026-12-16T13:58:56+08:00 - Hide closed mobile drawers from focus and stop Giscus hash reloads
